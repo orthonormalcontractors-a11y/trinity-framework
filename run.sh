@@ -15,7 +15,7 @@ if [ -f "$JAVA_PATH/bin/java" ]; then
     export JAVA_HOME="$JAVA_PATH"
     export PATH="$JAVA_HOME/bin:$PATH"
     # 确保 Java 在 PATH 中优先
-    export PATH="$JAVA_HOME/bin:$PATH"
+export PATH="$JAVA_HOME/bin:$PATH"
     echo "✅ Java 已配置: $JAVA_HOME"
     echo "   Java 版本: $($JAVA_HOME/bin/java -version 2>&1 | head -1)"
 else
@@ -39,7 +39,7 @@ if command -v conda &> /dev/null; then
         fi
     fi
     
-    conda activate trinity-stout
+conda activate trinity-stout
     if [ $? -ne 0 ]; then
         echo "❌ 错误: 无法激活 trinity-stout 环境"
         echo "请运行: conda activate trinity-stout"
