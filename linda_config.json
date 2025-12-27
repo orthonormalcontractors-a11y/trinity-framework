@@ -1,0 +1,12 @@
+{
+  "enable_web_search": true,
+  "search_provider": "duckduckgo",
+  "max_search_results": 5,
+  "enable_learning": true,
+  "knowledge_base_path": "./linda_knowledge",
+  "conversation_history_path": "./linda_conversations",
+  "use_api": false,
+  "api_provider": null,
+  "api_key": null
+}
+

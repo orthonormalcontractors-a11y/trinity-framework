@@ -1,0 +1,65 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    Trinity Framework - 使用说明
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 快速启动（推荐）
+───────────────────────────────────────────────────────────────────────────────
+
+方法 1: 使用快速启动脚本
+    cd "/Users/amy/OTR DNA"
+    ./run.sh
+
+方法 2: 使用完整启动脚本（带验证）
+    "/Users/amy/OTR DNA/start_with_stout.sh"
+
+方法 3: 手动启动
+    cd "/Users/amy/OTR DNA"
+    export JAVA_HOME=$(brew --prefix openjdk@11)/libexec/openjdk.jdk/Contents/Home
+    conda activate trinity-stout
+    python trinity_app.py
+
+⚠️  重要提示
+───────────────────────────────────────────────────────────────────────────────
+
+1. 必须激活 conda 环境: conda activate trinity-stout
+   - STOUT 只安装在这个环境中
+   - 系统 Python 没有 STOUT 模块
+
+2. 必须设置 JAVA_HOME
+   - STOUT 需要 Java 运行时环境
+   - 启动脚本会自动设置
+
+3. 如果看到 "No module named 'STOUT'" 错误
+   - 说明没有激活 conda 环境
+   - 运行: conda activate trinity-stout
+   - 然后再次运行应用程序
+
+✅ 验证安装
+───────────────────────────────────────────────────────────────────────────────
+
+运行前验证：
+
+    conda activate trinity-stout
+    which python
+    # 应该显示: .../trinity-stout/bin/python
+
+    python -c "from STOUT import translate_forward; print('✅ STOUT 可用')"
+    # 应该输出: ✅ STOUT 可用
+
+📝 已配置
+───────────────────────────────────────────────────────────────────────────────
+
+✅ Java: OpenJDK 11.0.29
+✅ STOUT: 2.0.5 (在 trinity-stout 环境中)
+✅ Conda 环境: trinity-stout (Python 3.10.8)
+✅ 回退命名: 已禁用（必须使用 STOUT）
+
+📚 更多信息
+───────────────────────────────────────────────────────────────────────────────
+
+- RUN_APPLICATION.md - 详细运行说明
+- QUICK_FIX.md - 快速故障排除
+- STOUT_REQUIRED.md - STOUT 配置说明
+
+═══════════════════════════════════════════════════════════════════════════════
+
